@@ -4,6 +4,10 @@ import { useState } from "react";
 import { cn } from "@/lib/utils";
 import type { TechItem } from "@/lib/config";
 
+const LOCAL_ICONS: Record<string, string> = {
+  canva: "/assets/tech/canva.svg",
+};
+
 type TechIconProps = {
   item: TechItem;
   size?: number;
@@ -19,7 +23,7 @@ type TechIconProps = {
  */
 export function TechIcon({ item, size = 40, className, withLabel = true }: TechIconProps) {
   const [failed, setFailed] = useState(false);
-  const src = `https://cdn.simpleicons.org/${item.slug}/cbc9d8`;
+  const src = LOCAL_ICONS[item.slug] ?? `https://cdn.simpleicons.org/${item.slug}/cbc9d8`;
 
   return (
     <span className={cn("group relative flex flex-col items-center gap-2.5", className)}>
@@ -61,7 +65,7 @@ export function TechIcon({ item, size = 40, className, withLabel = true }: TechI
  */
 export function TechIconInline({ item, size = 28 }: { item: TechItem; size?: number }) {
   const [failed, setFailed] = useState(false);
-  const src = `https://cdn.simpleicons.org/${item.slug}/cbc9d8`;
+  const src = LOCAL_ICONS[item.slug] ?? `https://cdn.simpleicons.org/${item.slug}/cbc9d8`;
 
   if (failed) {
     return (

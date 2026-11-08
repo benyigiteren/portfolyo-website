@@ -35,8 +35,8 @@ export function Navbar() {
       <header className={cn("fixed inset-x-0 top-0 z-50 border-b transition-all duration-300", scrolled ? "border-white/8 bg-void/85 backdrop-blur-xl" : "border-transparent bg-transparent")}>
         <motion.nav initial={reduce ? false : { opacity: 0, y: -12 }} animate={{ opacity: 1, y: 0 }} className="mx-auto flex h-[4.75rem] max-w-[90rem] items-center justify-between px-5 sm:px-8 lg:px-10">
           <Link href="/" aria-label={config.ui.aria.home} className="group flex items-center gap-3">
-            <span className="relative h-9 w-9 overflow-hidden rounded-full bg-black">
-              <Image src="/assets/yigit-brand.png" alt="" fill sizes="36px" className="object-cover transition-transform duration-500 group-hover:scale-110" />
+            <span className="relative block h-9 w-9 shrink-0">
+              <Image src="/assets/yigit-brand.png" alt="" fill sizes="36px" className="object-contain transition-transform duration-500 group-hover:scale-110" />
             </span>
             <span className="text-sm font-semibold tracking-[-.02em] text-ink sm:text-base">Yiğit Eren</span>
           </Link>

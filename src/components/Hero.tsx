@@ -24,13 +24,13 @@ export function Hero() {
             <ViewCounter />
           </motion.div>
 
-          <h1 className="mt-6 max-w-4xl text-[clamp(4.2rem,10.5vw,9rem)] font-semibold leading-[.84] tracking-[-.075em] text-ink" aria-label={`${config.hero.titlePrefix ?? "Merhaba,"} ${config.hero.titleHighlight ?? `Ben ${config.name}.`}`}>
-            <span className="block overflow-hidden pb-[.08em]">
+          <h1 className="mt-6 max-w-4xl text-[clamp(4.2rem,10.5vw,9rem)] font-semibold leading-[.94] tracking-[-.035em] text-ink" aria-label={`${config.hero.titlePrefix ?? "Merhaba,"} ${config.hero.titleHighlight ?? `Ben ${config.name}.`}`}>
+            <span className="block overflow-hidden pb-[.26em] -mb-[.26em]">
               <motion.span className="block" initial={reduce ? false : { y: "110%" }} animate={{ y: 0 }} transition={{ duration: .85, delay: .08, ease: [0.16, 1, 0.3, 1] }}>
                 {config.hero.titlePrefix ?? "Merhaba,"}
               </motion.span>
             </span>
-            <span className="block overflow-hidden pb-[.08em]">
+            <span className="block overflow-hidden pb-[.26em] -mb-[.26em]">
               <motion.span className="block text-accent" initial={reduce ? false : { y: "110%" }} animate={{ y: 0 }} transition={{ duration: .85, delay: .16, ease: [0.16, 1, 0.3, 1] }}>
                 {config.hero.titleHighlight ?? `Ben ${config.name}.`}
               </motion.span>
@@ -39,7 +39,7 @@ export function Hero() {
 
           <motion.div initial={reduce ? false : { opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .7, delay: .36 }} className="mt-7 max-w-2xl border-l border-accent/60 pl-5">
             <p className="text-base leading-relaxed text-mute sm:text-lg">
-              {config.hero.description ?? "Go ve Next.js ile web ürünleri geliştiriyorum. Projelerimi kendi sunucularımda çalıştırıyorum."}
+              {config.hero.description ?? "Teknoloji meraklısı, yapay zekâ araçlarından faydalanarak yazılım ve dijital ürünler geliştiren birisi."}
             </p>
           </motion.div>
 
@@ -55,10 +55,7 @@ export function Hero() {
 
         <motion.div initial={reduce ? false : { opacity: 0, scale: .92 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: .9, delay: .2, ease: [0.16, 1, 0.3, 1] }} className="relative mx-auto hidden h-[27rem] w-[27rem] lg:block">
           <div className="relative h-full w-full">
-            <div className="pointer-events-none absolute inset-0 scale-125 rounded-full bg-accent/15 blur-[70px]" aria-hidden />
-            <div className="relative h-full w-full overflow-hidden rounded-full bg-black">
-              <Image src="/assets/yigit-brand.png" alt="Yiğit Eren logosu" fill priority sizes="(max-width: 1024px) 80vw, 38vw" className="object-cover" />
-            </div>
+            <Image src="/assets/yigit-brand.png" alt="Yiğit Eren logosu" fill priority sizes="(max-width: 1024px) 80vw, 38vw" className="object-contain" />
           </div>
         </motion.div>
       </div>

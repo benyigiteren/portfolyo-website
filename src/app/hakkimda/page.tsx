@@ -8,7 +8,7 @@ import { MagneticButton } from "@/components/MagneticButton";
 
 export const metadata: Metadata = {
   title: "Hakkımda",
-  description: "Yiğit Eren — Go ve Next.js ile ürün geliştiren yazılımcı.",
+  description: "Yiğit Eren — Teknoloji meraklısı; açık kaynak, modern web ve yazılım geliştirme üzerine kişisel notlar.",
 };
 
 export default function HakkimdaPage() {
@@ -29,7 +29,7 @@ export default function HakkimdaPage() {
 
             <Reveal delay={.1}>
               <div className="border-t border-accent/65 pt-6">
-                <p className="max-w-xl text-lg leading-relaxed text-ink/90 sm:text-xl">15 yaşındayım. Go ve Next.js ile web uygulamaları geliştiriyor, projelerimi kendi sunucularımda çalıştırıyorum.</p>
+                <p className="max-w-xl text-lg leading-relaxed text-ink/90 sm:text-xl">Go ve Next.js başta olmak üzere modern web teknolojileriyle uygulamalar geliştiriyor, projelerimi kendi sunucularımda çalıştırıyorum.</p>
                 <dl className="mt-9 grid grid-cols-2 gap-x-6 gap-y-7 text-sm sm:grid-cols-3">
                   <div><dt className="text-[10px] uppercase tracking-[.18em] text-faint">Konum</dt><dd className="mt-2 text-ink">Bursa</dd></div>
                   <div><dt className="text-[10px] uppercase tracking-[.18em] text-faint">Odak</dt><dd className="mt-2 text-ink">Web & Backend</dd></div>

@@ -2,7 +2,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "@/components/icons";
 import { Hero } from "@/components/Hero";
-import { TechMarquee } from "@/components/TechMarquee";
 import { ProjectCard } from "@/components/ProjectCard";
 import { Reveal } from "@/components/Reveal";
 import { MagneticButton } from "@/components/MagneticButton";
@@ -14,10 +13,6 @@ export default function HomePage() {
   return (
     <>
       <Hero />
-
-      <div className="relative border-y border-white/8 bg-black/30 py-1">
-        <TechMarquee className="marquee-mask border-none" />
-      </div>
 
       <section id="projeler" className="relative mx-auto max-w-[90rem] px-5 py-24 sm:px-8 sm:py-32 lg:px-10 lg:py-36">
         <div className="flex flex-col gap-6 border-b border-white/10 pb-9 sm:flex-row sm:items-end sm:justify-between">
@@ -44,22 +39,22 @@ export default function HomePage() {
         <div className="pointer-events-none absolute right-0 top-0 h-80 w-80 rounded-full bg-accent/8 blur-[120px]" aria-hidden />
         <div className="relative mx-auto grid max-w-[86rem] gap-14 px-5 sm:px-8 lg:grid-cols-[.65fr_1.35fr] lg:items-center lg:gap-20 lg:px-10">
           <Reveal className="mx-auto w-full max-w-[16rem] sm:max-w-xs">
-            <div className="relative aspect-square overflow-hidden rounded-full bg-black">
-              <Image src="/assets/yigit-brand.png" alt="Yiğit Eren logosu" fill sizes="(max-width: 1024px) 64vw, 28vw" className="object-cover" />
+            <div className="relative aspect-square w-full">
+              <Image src="/assets/yigit-brand.png" alt="Yiğit Eren logosu" fill sizes="(max-width: 1024px) 64vw, 28vw" className="object-contain" />
             </div>
           </Reveal>
 
           <div>
             <Reveal>
               <p className="section-kicker">Hakkımda</p>
-              <h2 className="mt-5 max-w-4xl text-[clamp(3rem,6vw,6rem)] font-semibold leading-[.92] tracking-[-.06em] text-ink">15 yaşındayım.<br /><span className="text-accent">Ürün geliştiriyorum.</span></h2>
-              <p className="mt-7 max-w-2xl text-base leading-relaxed text-mute sm:text-lg">Go ve Next.js ağırlıklı çalışıyorum. Web uygulamaları geliştiriyor, Docker ile kendi sunucularımda yayınlıyorum.</p>
+              <h2 className="mt-5 max-w-4xl text-[clamp(3rem,6vw,6rem)] font-semibold leading-[.92] tracking-[-.06em] text-ink">15 yaşında,<br /><span className="text-accent">dümdüz bir geliştirici.</span></h2>
+              <p className="mt-7 max-w-2xl text-base leading-relaxed text-mute sm:text-lg">Teknoloji meraklısıyım. Aklıma esen projeleri yapay zekâ ve modern araçlarla geliştirip kendi sunucumda çalıştırıyorum.</p>
             </Reveal>
 
             <Reveal delay={.08}>
               <div className="mt-8 grid gap-px overflow-hidden rounded-2xl border border-white/8 bg-white/8 sm:grid-cols-3">
-                <div className="bg-surface p-5"><p className="text-[10px] uppercase tracking-[.18em] text-faint">Yaş</p><p className="mt-2 text-lg font-medium text-ink">15</p></div>
-                <div className="bg-surface p-5"><p className="text-[10px] uppercase tracking-[.18em] text-faint">Alan</p><p className="mt-2 text-lg font-medium text-ink">Web & Backend</p></div>
+                <div className="bg-surface p-5"><p className="text-[10px] uppercase tracking-[.18em] text-faint">Odak</p><p className="mt-2 text-lg font-medium text-ink">Performans & Web</p></div>
+                <div className="bg-surface p-5"><p className="text-[10px] uppercase tracking-[.18em] text-faint">Altyapı</p><p className="mt-2 text-lg font-medium text-ink">Self-hosted</p></div>
                 <div className="bg-surface p-5"><p className="text-[10px] uppercase tracking-[.18em] text-faint">Konum</p><p className="mt-2 text-lg font-medium text-ink">Bursa</p></div>
               </div>
             </Reveal>

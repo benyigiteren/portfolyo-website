@@ -3,8 +3,8 @@
   "email": "merhaba@yigiteren.org",
   "location": "Bursa, Türkiye",
   "url": "https://yigiteren.org",
-  "keywords": "yigiteren, yigit, yigitdev, yigiteren org, yazılım, yitener, yitenerdev, yiğit eren,yigiteren",
-  "description": "Yiğit Eren — Go ve Next.js ile web ürünleri ve açık kaynak projeler geliştiren, yapay zeka araçlarını kullanan bir geliştirici.",
+  "keywords": "yiğit eren, yigiteren, teknoloji meraklısı, yazılım, web geliştirme, açık kaynak, portfolyo",
+  "description": "Yiğit Eren — Teknoloji meraklısı. Modern web teknolojileri, yazılım ve açık kaynak dünyası üzerine kişisel portfolyo ve arşiv.",
   "social": [
     {
       "label": "YouTube",
@@ -46,15 +46,15 @@
     }
   ],
   "hero": {
-    "role": "Geliştirici",
+    "role": "Teknoloji Meraklısı",
     "badge": "Türkiye, Bursa",
     "titlePrefix": "Merhaba,",
     "titleHighlight": "Ben Yiğit.",
-    "description": "Yapayzeka araçlarını kullanarak yazılım geliştiriyorum; mobil ve web alanlarında uygulamalar geliştiriyorum."
+    "description": "Teknoloji meraklısı, yapay zekâ araçlarından faydalanarak yazılım ve dijital ürünler geliştiren birisi."
   },
   "about": {
     "title": "Ben Yiğit.",
-    "bio": "15 yaşındayım. Go ve Next.js ile web uygulamaları geliştiriyor, projelerimi kendi sunucularımda çalıştırıyorum.",
+    "bio": "Go ve Next.js başta olmak üzere modern web teknolojileriyle uygulamalar geliştiriyor, projelerimi kendi sunucularımda çalıştırıyorum.",
     "age": "15",
     "focus": "Web & Backend",
     "infra": "Self-hosted",
@@ -311,10 +311,9 @@
   ],
   "footer": {
     "credit": "© 2026 Yiğit Eren",
-    "tagline": "Merhaba ben Yiğit :D",
-    "repoPrompt": "Websitemi beğendin mi?",
-    "repoLink": "https://github.com/benyigiteren/portfolyo-website",
-    "repoLinkLabel": "Al Github Reposu"
+    "tagline": "Teknoloji, açık kaynak ve modern yazılım üzerine kişisel notlar ve proje arşivi.",
+    "repoPrompt": "Açık kaynak portfolyo projesi",
+    "repoLinkLabel": "GitHub Reposu"
   },
   "ui": {
     "statusLabels": {

@@ -12,13 +12,10 @@ export function Footer() {
         <div className="grid gap-12 lg:grid-cols-[1.3fr_.7fr_.7fr]">
           <div>
             <Link href="/" className="group inline-flex items-center gap-4">
-              <span className="relative h-12 w-12 overflow-hidden rounded-full bg-black">
-                <Image src="/assets/yigit-brand.png" alt="" fill sizes="48px" className="object-cover transition-transform duration-500 group-hover:rotate-6 group-hover:scale-110" />
+              <span className="relative block h-12 w-12 shrink-0">
+                <Image src="/assets/yigit-brand.png" alt="" fill sizes="48px" className="object-contain transition-transform duration-500 group-hover:rotate-6 group-hover:scale-110" />
               </span>
-              <span>
-                <span className="block text-lg font-semibold tracking-[-.03em] text-ink">YİĞİT EREN</span>
-                <span className="mt-1 block text-[9px] uppercase tracking-[.2em] text-faint">Developer · Vibecoder · Builder</span>
-              </span>
+              <span className="block text-lg font-semibold tracking-[-.03em] text-ink">YİĞİT EREN</span>
             </Link>
             <p className="mt-6 max-w-md text-sm leading-relaxed text-mute">{config.footer.tagline}</p>
             <a href={`mailto:${config.email}`} className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-ink transition-colors hover:text-accent">{config.email}<ArrowUpRight size={14} /></a>
