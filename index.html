@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Yiğit Eren — Yazılım Geliştirici</title>
+    <meta name="description" content="Yiğit Eren’in resmî bağlantıları: Instagram, YouTube, X, Discord, GitHub ve e-posta." />
+    <meta name="author" content="Yiğit Eren" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#030101" />
+    <link rel="canonical" href="https://yigiteren.org/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:site_name" content="Yiğit Eren" />
+    <meta property="og:title" content="Yiğit Eren — Yazılım Geliştirici" />
+    <meta property="og:description" content="Instagram, YouTube, X, Discord, GitHub ve e-posta. Bana buradan ulaşabilirsin." />
+    <meta property="og:url" content="https://yigiteren.org/" />
+    <meta property="og:image" content="https://yigiteren.org/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Yiğit Eren — kırmızı logo, isim ve liquid glass bağlantı kartları" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Yiğit Eren — Yazılım Geliştirici" />
+    <meta name="twitter:description" content="Instagram, YouTube, X, Discord, GitHub ve e-posta. Bana buradan ulaşabilirsin." />
+    <meta name="twitter:image" content="https://yigiteren.org/og.png" />
+
+    <link rel="icon" href="/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preload" href="/fonts/inter-tight-latin-ext.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/logo.webp" as="image" type="image/webp" />
+
+    <!-- React yüklenene kadar ilk boyama: boş ekran yerine anında iskelet -->
+    <style>
+      html, body { margin: 0; background: #030101; }
+      .boot {
+        box-sizing: border-box;
+        min-height: 100vh;
+        min-height: 100dvh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 20px 0;
+        color: #f4ecea;
+        font-family: "Inter Tight", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      .boot-logo {
+        width: clamp(3.5rem, min(20vw, calc(12.8dvh - 16px)), 6.4rem);
+        height: auto;
+        display: block;
+      }
+      .boot-name {
+        margin: 12px 0 6px;
+        font-size: clamp(2.3rem, 8.4vw, 2.85rem);
+        font-weight: 650;
+        line-height: 1.02;
+        letter-spacing: -0.035em;
+      }
+      .boot-tag {
+        margin: 0 0 clamp(8px, 1.8dvh, 16px);
+        font-size: 0.68rem;
+        font-weight: 500;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: rgba(245, 222, 221, 0.68);
+      }
+      .boot-links {
+        display: flex;
+        flex-direction: column;
+        gap: clamp(9px, calc(4.07dvh - 14.1px), 16px);
+        width: min(100vw - 3.5rem, 26rem);
+      }
+      .boot-card {
+        height: clamp(52px, calc(11.6dvh - 13.8px), 72px);
+        border-radius: 26px;
+        background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0) 40%), rgba(5, 1, 2, 0.4);
+        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16), inset 0 0 0 1px rgba(255, 255, 255, 0.07), 0 24px 48px -20px rgba(0, 0, 0, 0.9);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+      }
+      @media (max-width: 21rem) {
+        .boot-links { width: calc(100vw - 2.25rem); }
+        .boot-card { height: 62px; border-radius: 22px; }
+      }
+      @media (min-width: 45rem) and (max-height: 43rem) {
+        .boot-name { font-size: 1.95rem; }
+        .boot-tag { font-size: 0.62rem; margin-bottom: 14px; }
+        .boot-links { gap: 10px; }
+        .boot-card { height: 52px; border-radius: 22px; }
+        .boot-logo { width: 4rem; }
+      }
+    </style>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Yiğit Eren",
+        "url": "https://yigiteren.org/",
+        "email": "mailto:merhaba@yigiteren.org",
+        "jobTitle": "Yazılım Geliştirici",
+        "description": "Go ve TypeScript ağırlıklı açık kaynak yazılımlar geliştiren yazılım geliştirici.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Bursa",
+          "addressCountry": "TR"
+        },
+        "sameAs": [
+          "https://github.com/benyigiteren",
+          "https://youtube.com/@benyigiteren",
+          "https://instagram.com/benyigiteren",
+          "https://x.com/benyigiteren"
+        ],
+        "knowsAbout": ["Go", "TypeScript", "Next.js", "React", "SQLite", "Self-hosted", "Açık kaynak"]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root">
+      <div class="boot" aria-hidden="true">
+        <img class="boot-logo" src="/logo.webp" width="640" height="547" alt="" />
+        <p class="boot-name">Yiğit Eren</p>
+        <p class="boot-tag">Bursa, Türkiye</p>
+        <div class="boot-links">
+          <span class="boot-card"></span>
+          <span class="boot-card"></span>
+          <span class="boot-card"></span>
+          <span class="boot-card"></span>
+          <span class="boot-card"></span>
+          <span class="boot-card"></span>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

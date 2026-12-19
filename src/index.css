@@ -1,0 +1,271 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Inter Tight";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("/fonts/inter-tight-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: "Inter Tight";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("/fonts/inter-tight-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@theme {
+  --font-sans: "Inter Tight", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    -webkit-text-size-adjust: 100%;
+    scrollbar-color: #3d0b10 #050102;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: #030101;
+    color: #f4ecea;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background: #a31b25;
+    color: #fff;
+  }
+
+  :focus-visible {
+    outline: 2px solid #ff5462;
+    outline-offset: 3px;
+  }
+}
+
+/* Film greni: arka plan katmanının en üstünde ince doku */
+.grain {
+  position: absolute;
+  inset: -50%;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  opacity: 0.06;
+  mix-blend-mode: overlay;
+  pointer-events: none;
+}
+
+/* Logo yüzüşü */
+@keyframes logo-float {
+  from {
+    transform: translateY(-2px);
+  }
+  to {
+    transform: translateY(3px);
+  }
+}
+
+.logo-float {
+  animation: logo-float 7s ease-in-out infinite alternate;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-float {
+    animation: none;
+  }
+}
+
+/* Sahne yerleşimi — yüksekliğe göre akışkan ölçüler:
+   her ekrana tam sığar, büyük ekranlarda tam boy görünür. */
+.stage {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  width: min(100% - 3.5rem, 26rem);
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin-inline: auto;
+  padding-block: 1.5rem 0.7rem;
+  padding-block: clamp(0.6rem, 3.2dvh, 2rem) 0.7rem;
+}
+
+.identity {
+  margin-top: auto;
+  margin-bottom: 1.2rem;
+  margin-bottom: clamp(0.6rem, 2.4dvh, 1.4rem);
+  text-align: center;
+}
+
+.logo-wrap {
+  position: relative;
+  isolation: isolate;
+  width: clamp(4.9rem, min(20vw, 11.5vh), 6.4rem);
+  width: clamp(3.5rem, min(20vw, calc(12.8dvh - 16px)), 6.4rem);
+  margin: 0 auto 0.8rem;
+  margin-bottom: clamp(0.55rem, 1.8dvh, 0.8rem);
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  gap: clamp(0.56rem, calc(4.07dvh - 14.1px), 1rem);
+}
+
+.site-foot {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: auto;
+  padding-top: 1rem;
+  padding-top: clamp(0.5rem, 1.4dvh, 1.1rem);
+  font-size: 0.64rem;
+  font-weight: 500;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: rgba(250, 226, 224, 0.56);
+}
+
+.link-card-inner {
+  padding-block: 0.875rem;
+  padding-block: clamp(0.5rem, calc(3.49dvh - 11.8px), 0.875rem);
+}
+
+.link-card-icon {
+  width: 2.75rem;
+  height: 2.75rem;
+  width: clamp(2.25rem, calc(4.65dvh + 9.6px), 2.75rem);
+  height: clamp(2.25rem, calc(4.65dvh + 9.6px), 2.75rem);
+}
+
+/* Kısa ekranlar: yalnızca geniş ekranlarda (dizüstü, masaüstü) sıkıştır;
+   telefonlarda tarayıcı çubukları yüzünden arayüz küçülmesin. */
+@media (max-width: 21rem) {
+  .stage {
+    width: min(100% - 2.25rem, 26rem);
+  }
+
+  .link-card-inner {
+    gap: 0.6rem;
+    padding-inline: 0.75rem;
+  }
+
+  .link-card-icon {
+    width: 2.4rem;
+    height: 2.4rem;
+  }
+
+  .link-card-handle {
+    font-size: 0.74rem;
+  }
+
+  .link-card-inner > .ml-auto {
+    width: 1.75rem;
+    height: 1.75rem;
+  }
+}
+
+@media (min-width: 45rem) and (max-height: 50rem) {
+  .stage {
+    padding-block: 1rem 0.75rem;
+  }
+
+  .identity {
+    margin-bottom: 0.95rem;
+  }
+
+  .logo-wrap {
+    width: 4.6rem;
+    height: auto;
+    margin-bottom: 0.65rem;
+  }
+
+  .logo-float {
+    animation: none;
+  }
+
+  .identity-name {
+    margin-bottom: 0.35rem;
+    font-size: 2.2rem;
+  }
+
+  .identity-role {
+    margin-bottom: 0.3rem;
+    font-size: 0.64rem;
+  }
+
+  .identity-bio {
+    font-size: 0.86rem;
+    line-height: 1.45;
+  }
+
+  .links {
+    gap: 12px;
+  }
+
+  .link-card-inner {
+    padding-block: 0.6rem;
+  }
+
+  .link-card-icon {
+    width: 2.6rem;
+    height: 2.6rem;
+  }
+
+  .site-foot {
+    padding-top: 0.8rem;
+  }
+}
+
+@media (min-width: 45rem) and (max-height: 43rem) {
+  .stage {
+    padding-block: 0.5rem 0.4rem;
+  }
+
+  .identity {
+    margin-bottom: 0.6rem;
+  }
+
+  .logo-wrap {
+    width: 4rem;
+    margin-bottom: 0.45rem;
+  }
+
+  .identity-name {
+    margin-bottom: 0.25rem;
+    font-size: 1.95rem;
+  }
+
+  .identity-role {
+    font-size: 0.62rem;
+  }
+
+  .identity-bio {
+    font-size: 0.8rem;
+    line-height: 1.42;
+  }
+
+  .links {
+    gap: 10px;
+  }
+
+  .link-card-inner {
+    padding-block: 0.45rem;
+  }
+
+  .link-card-icon {
+    width: 2.25rem;
+    height: 2.25rem;
+  }
+
+  .site-foot {
+    padding-top: 0.5rem;
+  }
+}
