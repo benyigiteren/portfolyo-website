@@ -22,10 +22,10 @@ npm run preview  # dist/ önizleme
 
 ## Yayın
 
-Statik çıktı `dist/` klasörüdür. Cloudflare Pages (veya herhangi bir statik hosting) için:
+Cloudflare Workers üzerinde statik asset olarak yayınlanır (`wrangler.jsonc` → `dist/`).
 
-- Build komutu: `npm run build`
-- Çıktı klasörü: `dist`
+- Otomatik: `main` dalına push → Cloudflare Workers Builds (`npm run build` + `npx wrangler deploy`)
+- Manuel: `npm run build && npx wrangler deploy`
 
 ## İçerik düzenleme
 
